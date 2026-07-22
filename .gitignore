@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+venv/
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+data/
+*.csv
+*.xlsx
+*.docx

@@ -165,6 +165,6 @@ model.fit(X, y, coords)
 
 ---
 
-> 📌 **说明**: 本仓库是对论文方法的教学实现，与你原有的 `GW-XGBoost.py` 脚本互补——脚本侧重批量处理，本仓库侧重模块化框架和可解释性。
+> 📌 论文方法的复现整理。之前写的 `GW-XGBoost.py` 脚本跑批量数据，这个仓库把流程拆成了模块，加了 SHAP 和敏感性分类。
 >
 > 📬 **作者**: YTGRSc | GIS · Remote Sensing · Spatial ML · Explainable AI
